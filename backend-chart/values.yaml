@@ -1,0 +1,14 @@
+replicaCount: 2
+
+image:
+  repository: <yourACR>.azurecr.io/backend
+  tag: latest
+  pullPolicy: Always
+
+service:
+  type: ClusterIP
+  port: 5000
+
+env:
+  - name: MESSAGE
+    value: "Hello from Backend"
